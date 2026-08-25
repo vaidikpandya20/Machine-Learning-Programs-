@@ -1,0 +1,21 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<PetalLengthCm &le; 2.45<br/>entropy = 1.585<br/>samples = 120<br/>value = [40, 41, 39]<br/>class = Iris-versicolor>, fillcolor="#fdfffd"] ;
+1 [label=<entropy = 0.0<br/>samples = 40<br/>value = [40, 0, 0]<br/>class = Iris-setosa>, fillcolor="#e58139"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<PetalLengthCm &le; 4.75<br/>entropy = 1.0<br/>samples = 80<br/>value = [0, 41, 39]<br/>class = Iris-versicolor>, fillcolor="#f5fef9"] ;
+0 -> 2 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+3 [label=<PetalWidthCm &le; 1.65<br/>entropy = 0.179<br/>samples = 37<br/>value = [0, 36, 1]<br/>class = Iris-versicolor>, fillcolor="#3ee684"] ;
+2 -> 3 ;
+4 [label=<entropy = 0.0<br/>samples = 36<br/>value = [0, 36, 0]<br/>class = Iris-versicolor>, fillcolor="#39e581"] ;
+3 -> 4 ;
+5 [label=<entropy = 0.0<br/>samples = 1<br/>value = [0, 0, 1]<br/>class = Iris-virginica>, fillcolor="#8139e5"] ;
+3 -> 5 ;
+6 [label=<PetalWidthCm &le; 1.75<br/>entropy = 0.519<br/>samples = 43<br/>value = [0, 5, 38]<br/>class = Iris-virginica>, fillcolor="#9253e8"] ;
+2 -> 6 ;
+7 [label=<entropy = 1.0<br/>samples = 8<br/>value = [0, 4, 4]<br/>class = Iris-versicolor>, fillcolor="#ffffff"] ;
+6 -> 7 ;
+8 [label=<entropy = 0.187<br/>samples = 35<br/>value = [0, 1, 34]<br/>class = Iris-virginica>, fillcolor="#853fe6"] ;
+6 -> 8 ;
+}
